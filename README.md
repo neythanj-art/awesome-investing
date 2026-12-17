@@ -59,6 +59,7 @@ First, before you start to invest why not learn a thing or two?
 |[KoyFin](https://www.koyfin.com/)|Investment research tool|
 |[Seeking Alpha](https://seekingalpha.com/)|Some people write their research. Some people pay.|
 |[ROIC.ai](https://www.roic.ai)|Minimalistic financial data for public companies|
+|[Agentic  Sovereign  Capital](https://agenticsovereigncapital.com)|Stock  research  for  individual  investors  with  dated  fair  values  for  500+  companies,  bear  case  shown,  portfolio  monitoring  and  market  intelligence.  Free  plan  available|
 
 # Insider & Superinvestors portfolios
 
